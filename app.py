@@ -14,7 +14,7 @@ load_dotenv()
 # ---------------- GROQ CLIENT ---------------- #
 
 client = Groq(
-    api_key=st.secrets("GROQ_API_KEY")
+    api_key=st.secrets["GROQ_API_KEY"]
 )
 
 # ---------------- PDF FUNCTION ---------------- #
